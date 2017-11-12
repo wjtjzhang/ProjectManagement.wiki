@@ -16,3 +16,9 @@
 * Risk management plan.
 * Perform kick-off meeting.
 
+## Executing
+* Engage resources assigned for a project to work on the project.
+* Execution management.
+* Ensure implementation of a quality management plan.
+* Implement the approved changes.
+* Take actions in order to reduce this risk or even eliminate it.
